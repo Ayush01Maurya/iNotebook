@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+# 📝 iNotebook
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**iNotebook** is a secure and cloud-based full-stack note-taking web application built with the MERN stack (MongoDB, Express.js, React, Node.js). It allows users to register, log in, and manage personal notes securely across devices.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📚 Table of Contents
 
-### `npm start`
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Installation](#-installation)
+- [API Endpoints](#-api-endpoints-backend)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Features
 
-### `npm test`
+- 🔐 User authentication with JWT
+- ✍️ Create, edit, and delete personal notes
+- 📁 Persistent storage using MongoDB
+- 🧩 Form validation with `express-validator`
+- ⚛️ React UI with responsive design (Bootstrap 5)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠 Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Frontend**: React, React Router, Bootstrap 5
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB with Mongoose
+- **Authentication**: JSON Web Tokens (JWT)
+- **Other Tools**: Nodemon, Concurrently, CORS, Bcrypt.js
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🧰 Installation
 
-### `npm run eject`
+### Prerequisites
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Node.js and npm installed
+- MongoDB installed and running
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 1. Clone the Repository
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+git clone https://github.com/your-username/inotebook.git
+cd inotebook
+```
+### 2. Setup Backend
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd backend
+npm install
+```
+### 3. Setup Frontend
 
-## Learn More
+```bash
+cd ../iNotebook
+npm install
+```
+### 4. Run Both Servers
+From the frontend folder, run:
+```bash
+npm run both
+```
+This will concurrently start:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+React app on http://localhost:3000
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Express server on http://localhost:5000
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🔗 API Endpoints (Backend)
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+| Method | Endpoint           | Description        |
+| ------ | ------------------ | ------------------ |
+| POST   | `/api/auth/login`  | Login user         |
+| POST   | `/api/auth/signup` | Register user      |
+| GET    | `/api/notes`       | Get all user notes |
+| POST   | `/api/notes`       | Create a new note  |
+| PUT    | `/api/notes/:id`   | Update a note      |
+| DELETE | `/api/notes/:id`   | Delete a note      |
