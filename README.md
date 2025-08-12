@@ -43,7 +43,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/inotebook.git
+git clone https://github.com/Ayush01Maurya/iNotebook.git
 cd inotebook
 ```
 ### 2. Setup Backend
@@ -55,7 +55,7 @@ npm install
 ### 3. Setup Frontend
 
 ```bash
-cd ../iNotebook
+cd ../inotebook
 npm install
 ```
 ### 4. Run Both Servers
